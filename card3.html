@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>card-3</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+      }
+
+      .card {
+        border: 35px double black;
+        border-style: groove;
+        height: 400px;
+        width: 300px;
+        display: flex;
+        align-items: center;
+        padding-bottom: 30px;
+        position: relative;
+        cursor: pointer;
+        background-image: conic-gradient(
+          black,
+          rgb(20, 20, 20),
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59),
+          black,
+          black,
+          rgb(27, 26, 26),
+          rgb(59, 59, 59)
+        );
+      }
+
+      .cards {
+        height: 150px;
+        width: 100px;
+        border: 1px solid black;
+        border-radius: 10px;
+        position: absolute;
+        margin-left: 150px;
+        background-color: white;
+        color: rgb(14, 13, 13);
+        box-shadow: -2px 2px 5px black;
+        font-size: xx-large;
+        padding: 5px 0px 0px 5px;
+        text-shadow: 1.2px 0.5px 1px black;
+        font-family: serif;
+      }
+      .A {
+        z-index: 13;
+        left: 51px;
+        transform: rotateZ(25deg);
+        top: 160px;
+        transition: all 2s ease-in-out;
+        cursor: pointer;
+      }
+
+      .Q {
+        z-index: 12;
+        left: 35px;
+        transform: rotateZ(10deg);
+        top: 155px;
+        transition: all 2s ease-in-out;
+         cursor: pointer;
+      }
+
+      .Q:hover {
+        transform: rotateZ(-360deg) translateY(-140px) translateX(-165px);
+      }
+
+      .K {
+        z-index: 11;
+        left: 20px;
+        transform: rotateZ(0deg);
+         cursor: pointer;
+        top: 157px;
+        transition: all 2s ease-in-out;
+      }
+
+      .K:hover {
+        transform: rotateZ(-360deg) translateY(-140px) translateX(-150px);
+      }
+
+      .J {
+        z-index: 10;
+        left: 5px;
+        transform: rotateZ(-10deg);
+        top: 160px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .J:hover {
+        transform: rotateZ(-360deg) translateY(-140px) translateX(-135px);
+      }
+
+      .two {
+        z-index: 9;
+        left: -10px;
+        transform: rotateZ(-20deg);
+        top: 167px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .two:hover {
+        transform: rotateZ(-360deg) translateY(-150px) translateX(-120px);
+      }
+
+      .three {
+        z-index: 8;
+        left: -25px;
+        transform: rotateZ(-30deg);
+        top: 177px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .three:hover {
+        transform: rotateZ(-360deg) translateY(-160px) translateX(-105px);
+      }
+
+      .four {
+        z-index: 7;
+        left: -35px;
+         cursor: pointer;
+        transform: rotateZ(-40deg);
+        top: 190px;
+        transition: all 2s ease-in-out;
+      }
+
+      .four:hover {
+        transform: rotateZ(-360deg) translateY(-175px) translateX(-95px);
+      }
+
+      .five {
+        z-index: 6;
+        left: -42px;
+        transform: rotateZ(-45deg);
+        top: 203px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .five:hover {
+        transform: rotateZ(-360deg) translateY(-190px) translateX(-90px);
+      }
+
+      .six {
+        z-index: 5;
+        left: -45px;
+        transform: rotateZ(-55deg);
+        top: 215px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .six:hover {
+        transform: rotateZ(-360deg) translateY(-205px) translateX(-95px);
+      }
+
+      .seven {
+        z-index: 4;
+        left: -48px;
+        transform: rotateZ(-60deg);
+         cursor: pointer;
+        top: 230px;
+        transition: all 2s ease-in-out;
+      }
+
+      .seven:hover {
+        transform: rotateZ(-360deg) translateY(-215px) translateX(-90px);
+      }
+
+      .eight {
+        z-index: 3;
+        left: -48px;
+        transform: rotateZ(-70deg);
+        top: 245px;
+         cursor: pointer;
+        transition: all 2s ease-in-out;
+      }
+
+      .eight:hover {
+        transform: rotateZ(-360deg) translateY(-235px) translateX(-90px);
+      }
+
+      .nine {
+        z-index: 2;
+        left: -45px;
+        transform: rotateZ(-80deg);
+        top: 260px;
+        transition: all 2s ease-in-out;
+         cursor: pointer;
+      }
+
+      .nine:hover {
+        transform: rotateZ(-360deg) translateY(-250px) translateX(-90px);
+      }
+
+      .ten {
+        z-index: 1;
+        left: -43px;
+        transform: rotateZ(-95deg);
+        top: 282px;
+        transition: all 2s ease-in-out;
+         cursor: pointer;
+      }
+
+      .ten:hover {
+        transform: rotateZ(-360deg) translateY(-270px) translateX(-95px);
+      }
+
+      input:checked ~ .A {
+        left: -20px;
+        transform: rotateZ(0deg);
+        top: 150px;
+        box-shadow: 0px 0px 0px black;
+      }
+      input:checked ~ label[class="allcard"] .cards {
+        left: -20px;
+        transform: rotateZ(0deg);
+        top: 150px;
+        border: none;
+        box-shadow: 0px 0px 0px black;
+      }
+      input {
+        display: none;
+      }
+      .spade {
+        margin-top: -25px;
+        text-align: center;
+        font-size: 80px;
+      }
+      .smallspade {
+        margin-top: -13px;
+      }
+
+      .smallheart {
+        margin-top: -10px;
+        color: red;
+      }
+      .queen {
+        font-size: 80px;
+        margin-top: -25px;
+      }
+      .smallclub {
+        margin-top: -10px;
+      }
+      .king {
+        font-size: 80px;
+        margin-top: -25px;
+      }
+      .smalldiamond {
+        margin-top: -10px;
+        color: red;
+      }
+      .jack {
+        margin-left: 20px;
+        font-size: 80px;
+        margin-top: -25px;
+      }
+      .club2 {
+        margin-left: 30px;
+        margin-top: -45px;
+        font-size: 60px;
+      }
+      .diamond3 {
+        color: red;
+        margin-left: 30px;
+        margin-top: -55px;
+        font-size: 40px;
+      }
+      .spade4 {
+        font-size: 50px;
+        margin-left: 20px;
+        margin-top: -35px;
+      }
+      .heart5 {
+        color: red;
+        text-align: center;
+        margin-top: -50px;
+        font-size: 40px;
+      }
+      .blacksmalldiamond {
+        margin-top: -10px;
+        color: black;
+      }
+      .diamond6 {
+        font-size: 40px;
+        margin-top: -60px;
+        margin-left: 25px;
+      }
+      .spade7 {
+        text-align: center;
+        font-size: 35px;
+        margin-top: -68px;
+      }
+      .heart8 {
+        color: red;
+        margin-top: -70px;
+        margin-left: 30px;
+        font-size: 35px;
+      }
+      .club9 {
+        margin-left: 22px;
+        margin-top: -25px;
+        font-size: 30px;
+      }
+      .diamond10 {
+        color: red;
+        margin-top: -45px;
+        font-size: 29px;
+        margin-left: 35px;
+        text-align: center;
+      }
+      h1 {
+        color: whitesmoke;
+        margin: 0px;
+        visibility: hidden;
+      }
+      .tagline {
+        height: 90px;
+        width: 120px;
+        position: relative;
+        top: -130px;
+        left: 160px;
+        font-size: 20px;
+        background-image: linear-gradient(
+          48deg,
+          red,
+          blue,
+          green,
+          yellow,
+          indigo,
+          pink
+        );
+        -webkit-text-fill-color: transparent;
+        -webkit-background-clip: text;
+        animation: back 2s infinite ease-in-out;
+        cursor: pointer;
+      }
+      @keyframes back {
+        0% {
+          background-image: linear-gradient(
+            48deg,
+            red,
+            blue,
+            green,
+            yellow,
+            indigo,
+            pink
+          );
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+        20% {
+          background-image: linear-gradient(48deg, red, blue, indigo, pink);
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+        40% {
+          background-image: linear-gradient(48deg, yellow, green, pink);
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+        60% {
+          background-image: linear-gradient(48deg, red, blue, indigo);
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+        80% {
+          background-image: linear-gradient(48deg, green, yellow, pink);
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+        100% {
+          background-image: linear-gradient(48deg, red, blue, indigo);
+          -webkit-text-fill-color: transparent;
+          -webkit-background-clip: text;
+        }
+      }
+
+      .inputtop:checked ~ h1 {
+        visibility: visible;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <label class="tagline">
+        <input type="checkbox" class="inputtop" />
+        <h1>GAME OVER</h1>
+      </label>
+
+      <label>
+        <input type="checkbox" />
+
+        <div class="A cards">
+          A
+          <div class="smallspade">&spades;</div>
+          <div class="spade">&spades;</div>
+        </div>
+
+        <label class="allcard">
+          <div class="Q cards">
+            Q
+            <div class="smallheart">&hearts;</div>
+            <div class="queen">&#9819;</div>
+          </div>
+
+          <div class="K cards">
+            K
+            <div class="smallclub">&clubs;</div>
+            <div class="king">&#9812;</div>
+          </div>
+
+          <div class="J cards">
+            J
+            <div class="smalldiamond">&diams;</div>
+            <div class="jack">&#127199;</div>
+          </div>
+
+          <div class="two cards">
+            2
+            <div class="smallclub">&clubs;</div>
+            <div class="club2">
+              &clubs; <br />
+              &clubs;
+            </div>
+          </div>
+
+          <div class="three cards">
+            3
+            <div class="smalldiamond">&diams;</div>
+            <div class="diamond3">
+              &diams; <br />&diams; <br />
+              &diams;
+            </div>
+          </div>
+
+          <div class="four cards">
+            4
+            <div class="smallspade">&spades;</div>
+            <div class="spade4">&spades; &spades; <br />&spades; &spades;</div>
+          </div>
+
+          <div class="five cards">
+            5
+            <div class="smallheart">&hearts;</div>
+            <div class="heart5">
+              &hearts; &hearts;<br />&hearts;<br />&hearts; &hearts;
+            </div>
+          </div>
+
+          <div class="six cards">
+            6
+            <div class="blacksmalldiamond">&diams;</div>
+            <div class="diamond6">
+              &diams; &diams;<br />&diams; &diams;<br />&diams; &diams;
+            </div>
+          </div>
+
+          <div class="seven cards">
+            7
+            <div class="smallspade">&spades;</div>
+            <div class="spade7">
+              &spades; &spades;<br />&spades;<br />&spades; &spades;<br />&spades;
+              &spades;
+            </div>
+          </div>
+
+          <div class="eight cards">
+            8
+            <div class="smallheart">&hearts;</div>
+            <div class="heart8">
+              &hearts; &hearts;<br />&hearts; &hearts;<br />&hearts; &hearts;<br />&hearts;
+              &hearts;
+            </div>
+          </div>
+
+          <div class="nine cards">
+            9
+            <div class="smallclub">&clubs;</div>
+            <div class="club9">
+              &clubs; &clubs; &clubs; &clubs; &clubs; &clubs; &clubs; &clubs;
+              &clubs;
+            </div>
+          </div>
+
+          <div class="ten cards">
+            10
+            <div class="smalldiamond">&diams;</div>
+            <div class="diamond10">
+              &diams; &diams; &diams; &diams; &diams; &diams; &diams; &diams;
+              &diams; &diams;
+            </div>
+          </div>
+        </label>
+      </label>
+    </div>
+  </body>
+</html>
